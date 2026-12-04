@@ -21,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.kakuchnia.components.RecipeCard
+import com.example.kakuchnia.components.mockupRecipes
 import com.example.kakuchnia.ui.theme.KaKuchniaTheme
 import java.time.DayOfWeek
 import java.time.LocalDate
